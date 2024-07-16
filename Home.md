@@ -1,10 +1,9 @@
 Manuscript Number: IJF-D-23-00537R2 
-Authors: Bufalo, Michele and Liseo, Brunero and Orlando, Giuseppe
+Authors: Bufalo, Michele and Liseo, Brunero and Orlando, Giuseppe\\
  
-Instructions for reproducibility
+Instructions for reproducibility\\
 
-In order to reproduce Figure and Tables in the paper 
-Please follow the scheme below
+In order to reproduce Figure and Tables in the paper please follow the scheme below\\
 
 
 Fig. 7,8                    ForeLiseo3_new.m
