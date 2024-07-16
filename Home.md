@@ -9,16 +9,17 @@ Instructions for reproducibility
 In order to reproduce Figure and Tables in the paper please run the code as indicated below
 
 
-Object to reproduce         File to run\
 
-***
+| Object to reproduce| File to run           |
+|--------------------|-----------------------|
+| Fig. 7,8           | ForeLiseo3_new.m      |
+| Table 4 (Col. 1,2) | ForeLiseo3_new.m      | 
+| Table 4 (Col. 3)   | BenchmarkLiseo3_new.m | 
+| Table 4 (Col. 4)   | SARIMA_Liseo.m        | 
+| Table 4 (Col. 5,6) | egarch_volbrent.m     | 
+| Table 4 (Col. 7,8) | Sabr_Heston_Liseo.m   | 
+| Fig. 9             | ForeLiseo30_new.m     | 
+| Tab. 5             | ForeLiseo30_new.m     | 
 
-Fig. 7,8                    ForeLiseo3_new.m\
-Table 4 (Col. 1,2)          ForeLiseo3_new.m\
-Table 4 (Col. 3)            BenchmarkLiseo3_new.m\
-Table 4 (Col. 4)            SARIMA_Liseo.m\
-Table 4 (Col. 5,6)          egarch_volbrent.m\
-Table 4 (Col. 7,8)          Sabr_Heston_Liseo.m\
-Fig. 9                      ForeLiseo30_new.m\
-Tab. 5                      ForeLiseo30_new.m
+                     
 ***
