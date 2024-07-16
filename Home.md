@@ -8,8 +8,8 @@ Instructions for reproducibility
 
 In order to reproduce Figure and Tables in the paper please run the code as indicated below
 
-
-|--------------------|-----------------------|
+                     
+***
 | Object to reproduce| File to run           |
 |--------------------|-----------------------|
 | Fig. 7,8           | ForeLiseo3_new.m      |
