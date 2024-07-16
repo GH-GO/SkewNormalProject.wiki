@@ -14,6 +14,6 @@ Table 4 (Col. 4)            SARIMA_Liseo.m\
 Table 4 (Col. 5,6)          egarch_volbrent.m\
 Table 4 (Col. 7,8)          Sabr_Heston_Liseo.m\
 Fig. 9                      ForeLiseo30_new.m\
-Tab. 5                      ForeLiseo30_new.m\
+Tab. 5                      ForeLiseo30_new.m
 
 
