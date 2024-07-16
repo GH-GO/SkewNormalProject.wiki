@@ -6,7 +6,7 @@ Authors: Bufalo, Michele and Liseo, Brunero and Orlando, Giuseppe
  
 Instructions for reproducibility
 
-In order to reproduce Figure and Tables in the paper please run the code as indicated below
+In order to reproduce Figure and Tables in the paper please run the Matlab* code as indicated below
 
                      
 ***
@@ -22,3 +22,5 @@ In order to reproduce Figure and Tables in the paper please run the code as indi
 | Tab. 5             | ForeLiseo30_new.m     | 
                      
 ***
+
+*Note that the required add-ons on Matlab are Deep Learning and Symbolic.
