@@ -6,9 +6,10 @@ Authors: Bufalo, Michele and Liseo, Brunero and Orlando, Giuseppe
  
 Instructions for reproducibility
 
-In order to reproduce Figure and Tables in the paper please follow the scheme below
+In order to reproduce Figure and Tables in the paper please run the code as indicated below
 
 
+Object to reproduce         File to run\
 Fig. 7,8                    ForeLiseo3_new.m\
 Table 4 (Col. 1,2)          ForeLiseo3_new.m\
 Table 4 (Col. 3)            BenchmarkLiseo3_new.m\
