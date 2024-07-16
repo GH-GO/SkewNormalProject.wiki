@@ -1,4 +1,5 @@
-Manuscript Number: IJF-D-23-00537R2 
+Manuscript Number: IJF-D-23-00537R2 \
+Title: Skew--Brownian processes for estimating the volatility of crude oil Brent\
 Authors: Bufalo, Michele and Liseo, Brunero and Orlando, Giuseppe\
  
 Instructions for reproducibility\
@@ -14,3 +15,5 @@ Table 4 (Col. 5,6)          egarch_volbrent.m\
 Table 4 (Col. 7,8)          Sabr_Heston_Liseo.m\
 Fig. 9                      ForeLiseo30_new.m\
 Tab. 5                      ForeLiseo30_new.m\
+
+
